@@ -24,7 +24,7 @@ turbine = "1.2.1"
 spotless = "8.11.0"
 ktlint = "1.8.0"
 screenshot = "0.0.1-alpha16"
-molecule = "2.2.0"
+molecule = "2.3.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
